@@ -1,4 +1,4 @@
-package com.theAspiringSDET.ex_02_Selenium_Basics;
+package com.theAspiringSDET.ex02_Selenium_Basics;
 
 import org.openqa.selenium.edge.EdgeDriver;
 

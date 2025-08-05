@@ -1,4 +1,4 @@
-package com.theAspiringSDET.ex_02_Selenium_Basics;
+package com.theAspiringSDET.ex02_Selenium_Basics;
 
 public class TestSelenium06_System_GetPro_Selenium3 {
 
